@@ -1,134 +1,309 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Legit Graphix | Elite Design Studio</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <link rel="stylesheet" href="style.css"/>
-  <script src="https://unpkg.com/scrollreveal"></script>
+  <meta name="description" content="Legit Graphix and Prints provides creative graphic design, branding and professional printing services.">
+  <meta name="theme-color" content="#080b10">
+
+  <title>Legit Graphix and Prints | Creative Design & Printing</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-<!-- LOADER -->
-<div id="loader">LEGIT GRAPHIX</div>
+<!-- NAVIGATION -->
+<nav class="navbar" id="navbar">
+  <a href="#home" class="brand">
+    <span class="brand-icon">LG</span>
+    <span>LEGIT GRAPHIX<span class="brand-small">AND PRINTS</span></span>
+  </a>
 
-<!-- FLOATING SHAPES -->
-<div class="shape s1"></div>
-<div class="shape s2"></div>
-<div class="shape s3"></div>
+  <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+    ☰
+  </button>
+
+  <div class="nav-links" id="navLinks">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#contact" class="nav-cta">Let's Talk ↗</a>
+  </div>
+</nav>
 
 <!-- HERO -->
-<header class="hero">
-  <div class="overlay"></div>
+<header class="hero" id="home">
+  <div class="hero-background"></div>
+  <div class="hero-overlay"></div>
 
-  <nav>
-    <h2>Legit Graphix</h2>
-    <a href="#contact">Contact</a>
-  </nav>
+  <div class="hero-content reveal">
+    <span class="eyebrow">
+      <span class="status-dot"></span>
+      CREATIVE DESIGN & PRINTING STUDIO
+    </span>
 
-  <div class="hero-content glass">
-    <h1>Elite Visual Branding Studio</h1>
-    <p>We design premium visuals that make brands unforgettable</p>
-    <a href="#contact" class="btn">Start Your Project</a>
+    <h1>
+      We Turn Ideas Into
+      <span class="gradient-text">Visual Reality.</span>
+    </h1>
+
+    <p>
+      From stunning graphic designs to quality printing,
+      we help businesses and individuals stand out through creativity.
+    </p>
+
+    <div class="hero-buttons">
+      <a href="#portfolio" class="btn btn-primary">Explore Our Work ↗</a>
+      <a href="#contact" class="btn btn-outline">Start a Project</a>
+    </div>
+
+    <div class="hero-note">
+      <span>✦</span> Where Imagination Meets Reality
+    </div>
+  </div>
+
+  <div class="hero-bottom">
+    <span>CREATIVITY WITHOUT LIMITS</span>
+    <a href="#about">SCROLL TO EXPLORE ↓</a>
   </div>
 </header>
 
-<!-- TRUST -->
-<section class="trust">
-  <p>⚡ Fast Delivery</p>
-  <p>🎨 Premium Designs</p>
-  <p>💎 Agency Quality</p>
+<!-- TRUST STRIP -->
+<section class="trust-strip">
+  <div>✦ Creative Excellence</div>
+  <div>✦ Quality Printing</div>
+  <div>✦ Professional Branding</div>
+  <div>✦ Customer Satisfaction</div>
 </section>
 
 <!-- ABOUT -->
-<section class="section">
-  <h2>About Us</h2>
-  <p>
-    We are a creative studio focused on high-end branding, design systems, and visual identity that converts attention into clients.
-  </p>
+<section class="section about-section" id="about">
+  <div class="about-visual reveal">
+    <div class="about-image">
+      <img src="images/design1.jpg" alt="Creative work by Legit Graphix and Prints">
+    </div>
+    <div class="about-tag">
+      <strong>100%</strong>
+      <span>Creative Passion</span>
+    </div>
+  </div>
+
+  <div class="about-content reveal">
+    <span class="section-label">WHO WE ARE</span>
+    <h2>Creativity Is Our <span class="gradient-text">Identity.</span></h2>
+
+    <p>
+      Legit Graphix and Prints is a creative business passionate
+      about transforming ideas into beautiful and impactful designs.
+    </p>
+
+    <p>
+      We provide graphic design, visual branding and printing
+      solutions that help individuals, businesses and organisations
+      communicate their identity with confidence.
+    </p>
+
+    <div class="about-points">
+      <div>✓ Creative thinking</div>
+      <div>✓ Attention to detail</div>
+      <div>✓ Quality-focused service</div>
+      <div>✓ Professional delivery</div>
+    </div>
+
+    <a href="#services" class="text-link">Discover what we do ↗</a>
+  </div>
 </section>
 
 <!-- SERVICES -->
-<section class="section dark">
-  <h2>Services</h2>
+<section class="section services-section" id="services">
+  <div class="section-heading reveal">
+    <span class="section-label">WHAT WE OFFER</span>
+    <h2>Our Creative <span class="gradient-text">Services.</span></h2>
+    <p>Everything you need to give your brand a remarkable visual identity.</p>
+  </div>
 
-  <div class="grid">
-    <div class="card">Logo Design</div>
-    <div class="card">Brand Identity</div>
-    <div class="card">Social Media Ads</div>
-    <div class="card">Flyers & Posters</div>
-    <div class="card">Business Cards</div>
-    <div class="card">Printing Solutions</div>
+  <div class="services-grid">
+
+    <article class="service-card reveal">
+      <div class="service-icon icon-green">✳</div>
+      <span class="service-number">01</span>
+      <h3>Logo Design</h3>
+      <p>Unique and memorable logos that represent your brand identity.</p>
+      <a href="#contact">Get started ↗</a>
+    </article>
+
+    <article class="service-card reveal">
+      <div class="service-icon icon-purple">◈</div>
+      <span class="service-number">02</span>
+      <h3>Brand Identity</h3>
+      <p>Build a consistent and recognisable identity for your business.</p>
+      <a href="#contact">Get started ↗</a>
+    </article>
+
+    <article class="service-card reveal">
+      <div class="service-icon icon-orange">▧</div>
+      <span class="service-number">03</span>
+      <h3>Flyers & Posters</h3>
+      <p>Eye-catching promotional designs that communicate your message.</p>
+      <a href="#contact">Get started ↗</a>
+    </article>
+
+    <article class="service-card reveal">
+      <div class="service-icon icon-blue">✉</div>
+      <span class="service-number">04</span>
+      <h3>Business Stationery</h3>
+      <p>Business cards, letterheads, invitations and other materials.</p>
+      <a href="#contact">Get started ↗</a>
+    </article>
+
+    <article class="service-card reveal">
+      <div class="service-icon icon-pink">◎</div>
+      <span class="service-number">05</span>
+      <h3>Social Media Designs</h3>
+      <p>Creative social media graphics that make your business noticeable.</p>
+      <a href="#contact">Get started ↗</a>
+    </article>
+
+    <article class="service-card reveal">
+      <div class="service-icon icon-yellow">▤</div>
+      <span class="service-number">06</span>
+      <h3>Printing Services</h3>
+      <p>Quality printing solutions for your personal and business needs.</p>
+      <a href="#contact">Get started ↗</a>
+    </article>
+
   </div>
 </section>
 
 <!-- PORTFOLIO -->
-<section class="section">
-  <h2>Portfolio</h2>
+<section class="section portfolio-section" id="portfolio">
+  <div class="section-heading reveal">
+    <span class="section-label">OUR CREATIVE WORK</span>
+    <h2>Ideas Made <span class="gradient-text">Visible.</span></h2>
+    <p>A selection of our creative projects and visual designs.</p>
+  </div>
 
-  <div class="portfolio">
-    <img src="images/design1.jpg" class="work" onclick="openImage(this)">
-    <img src="images/design2.jpg" class="work" onclick="openImage(this)">
-    <img src="images/design3.jpg" class="work" onclick="openImage(this)">
+  <div class="portfolio-grid">
+
+    <button class="portfolio-item reveal" data-image="images/design1.jpg" aria-label="View design one">
+      <img src="images/design1.jpg" alt="Creative design project one" loading="lazy">
+      <span class="portfolio-overlay">View Project ↗</span>
+    </button>
+
+    <button class="portfolio-item reveal" data-image="images/design2.jpg" aria-label="View design two">
+      <img src="images/design2.jpg" alt="Creative design project two" loading="lazy">
+      <span class="portfolio-overlay">View Project ↗</span>
+    </button>
+
+    <button class="portfolio-item reveal" data-image="images/design3.jpg" aria-label="View design three">
+      <img src="images/design3.jpg" alt="Creative design project three" loading="lazy">
+      <span class="portfolio-overlay">View Project ↗</span>
+    </button>
+
+  </div>
+
+  <p class="portfolio-hint">Click any project to view it in full size.</p>
+</section>
+
+<!-- WHY US -->
+<section class="why-section">
+  <div class="why-content reveal">
+    <span class="section-label">WHY LEGIT GRAPHIX?</span>
+    <h2>More Than Design.<br><span class="gradient-text">We Create Impressions.</span></h2>
+    <p>
+      Every project deserves attention, creativity and a commitment
+      to quality. We work to make every design meaningful.
+    </p>
+  </div>
+
+  <div class="why-grid">
+    <div class="why-card reveal">
+      <span>01</span>
+      <h3>Creativity</h3>
+      <p>Fresh ideas and thoughtful visual concepts.</p>
+    </div>
+
+    <div class="why-card reveal">
+      <span>02</span>
+      <h3>Quality</h3>
+      <p>Care and attention in every project.</p>
+    </div>
+
+    <div class="why-card reveal">
+      <span>03</span>
+      <h3>Commitment</h3>
+      <p>Dedicated service from start to finish.</p>
+    </div>
   </div>
 </section>
 
-<!-- CTA -->
-<section class="cta glass" id="contact">
-  <h2>Let’s Build Something Elite</h2>
-  <p>Message us on WhatsApp to start your project</p>
-  <a href="https://wa.me/2349060052131" class="btn">Chat Now</a>
+<!-- BUSINESS CREDENTIALS -->
+<section class="credentials reveal">
+  <div class="credential-icon">✓</div>
+  <div>
+    <span class="section-label">BUSINESS CREDENTIALS</span>
+    <h2>SMEDAN Registered Business</h2>
+    <p>Registered with the Small and Medium Enterprises Development Agency of Nigeria.</p>
+  </div>
 </section>
 
-<!-- FLOAT -->
-<a class="float" href="https://wa.me/2349060052131">💬</a>
+<!-- CONTACT -->
+<section class="contact-section" id="contact">
+  <div class="contact-box reveal">
+    <span class="section-label">LET'S WORK TOGETHER</span>
+    <h2>Have an Idea?<br><span class="gradient-text">Let's Make It Happen.</span></h2>
+    <p>Tell us what you have in mind. Let's create something remarkable together.</p>
 
-<!-- POPUP -->
-<div id="popup" class="popup" onclick="closeImage()">
-  <img id="popupImg">
-</div>
+    <a href="https://wa.me/234XXXXXXXXXX?text=Hello%20Legit%20Graphix%20and%20Prints%2C%20I%20would%20like%20to%20make%20an%20enquiry."
+       class="btn btn-primary" target="_blank" rel="noopener">
+      Chat With Us on WhatsApp ↗
+    </a>
+  </div>
+</section>
 
-<footer>
-  <p>© 2026 Legit Graphix — Elite Creative Studio</p>
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-brand">
+    <span class="brand-icon">LG</span>
+    <div>
+      <strong>LEGIT GRAPHIX AND PRINTS</strong>
+      <p>Where Imagination Meets Reality.</p>
+    </div>
+  </div>
+
+  <div class="footer-links">
+    <a href="#home">Home</a>
+    <a href="#services">Services</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© <span id="year"></span> Legit Graphix and Prints. All rights reserved.</p>
+    <p>Designed with creativity. ✦</p>
+  </div>
 </footer>
 
-<script>
-/* LOADER */
-window.addEventListener("load", () => {
-  document.getElementById("loader").style.display = "none";
-});
+<!-- WHATSAPP FLOATING BUTTON -->
+<a class="whatsapp-float"
+   href="https://wa.me/234XXXXXXXXXX"
+   target="_blank"
+   rel="noopener"
+   aria-label="Contact us on WhatsApp">✆</a>
 
-/* ANIMATION */
-const sr = ScrollReveal({
-  distance: "80px",
-  duration: 1200,
-  delay: 200,
-  reset: false
-});
+<!-- IMAGE LIGHTBOX -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Portfolio image viewer">
+  <button class="lightbox-close" id="lightboxClose" aria-label="Close image">×</button>
+  <img id="lightboxImage" src="" alt="Expanded portfolio project">
+</div>
 
-sr.reveal(".hero-content", { origin: "top" });
-sr.reveal(".card", { interval: 120 });
-sr.reveal(".work", { interval: 120 });
-sr.reveal(".section h2", { origin: "left" });
-
-/* POPUP */
-function openImage(img){
-  document.getElementById("popup").style.display = "flex";
-  document.getElementById("popupImg").src = img.src;
-}
-
-function closeImage(){
-  document.getElementById("popup").style.display = "none";
-}
-
-/* PARALLAX */
-window.addEventListener("scroll", () => {
-  document.querySelector(".hero").style.backgroundPositionY =
-    window.scrollY * 0.4 + "px";
-});
-</script>
-
+<script src="script.js"></script>
 </body>
 </html>
